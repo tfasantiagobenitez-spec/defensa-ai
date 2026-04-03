@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.log
+logs/
+.vite/
+test-api.js
+debug-index.html
+login.json
+t_*.json
+defensa-ai.tar.gz
+frontend.log
+backend.log
